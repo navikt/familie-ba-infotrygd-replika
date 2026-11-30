@@ -83,6 +83,9 @@ spec:
           - "NAVident"
         groups:
           - id: "c62e908a-cf20-4ad0-b7b3-3ff6ca4bf38b"  # teamfamilie-baks-forvaltning
+          - id: "d21e00a4-969d-4b28-8782-dc818abfae65"  # saksbehandler
+          - id: "93a26831-9866-4410-927b-74ff51a9107c"  # veileder
+          - id: "9449c153-5a1e-44a7-84c6-7cc7a8867233"  # beslutter
 
       tenant: trygdeetaten.no
       replyURLs:
