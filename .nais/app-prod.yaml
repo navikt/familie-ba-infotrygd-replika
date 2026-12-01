@@ -43,7 +43,7 @@ spec:
     sqlInstances:
       - name: familie-ba-infotrygd-replika
         type: POSTGRES_18
-        tier: db-custom-1-3840
+        tier: db-custom-2-3840
         diskAutoresize: true
         cascadingDelete: false
         highAvailability: false
