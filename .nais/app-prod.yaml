@@ -8,6 +8,10 @@ metadata:
 spec:
   image: {{image}}
   port: 8080
+  startup:
+    path: /internal/health/liveness
+    periodSeconds: 10
+    failureThreshold: 30
   liveness:
     path: /internal/health/liveness
     initialDelay: 10
