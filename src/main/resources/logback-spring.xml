@@ -30,5 +30,6 @@
         <root level="info" />
     </springProfile>
 
+    <logger name="org.flywaydb.core.FlywayExecutor" level="WARN"/>
     <logger name="org.hibernate.orm.connections.pooling" level="WARN"/>
 </configuration>
