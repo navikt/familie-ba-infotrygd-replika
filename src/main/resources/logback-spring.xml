@@ -29,4 +29,6 @@
         <include resource="org/springframework/boot/logging/logback/defaults.xml" />
         <root level="info" />
     </springProfile>
+
+    <logger name="org.hibernate.orm.connections.pooling" level="WARN"/>
 </configuration>
